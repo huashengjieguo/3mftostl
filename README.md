@@ -1,7 +1,20 @@
 # Preview
-![3mf to stl](/website.png)
+![3mf to stl](/stl-to-3mf.png)
+![stl to 3mf](/website.png)
 
-# Deployment
+# About 3MF to STL Converter
+Online Tool Website [3MF to STL Converter](https://3mftostl.org/)，The core function of 3MF to STL Converter is to complete the conversion of 3MF files to STL files directly in the browser, eliminating the need for additional software installation. The entire conversion process boasts the following characteristics:
+- Fast and Efficient: Converts single or multiple files within seconds, with stable support for large-file conversions.
+- Secure and Private: All conversions are processed locally in the browser; files do not need to be uploaded to servers, ensuring user data security.
+- Completely Free: No registration required, no hidden charges, and no limits on conversion times or file sizes.
+- Multi-File Support: Allows simultaneous upload and conversion of multiple 3MF files, enhancing batch processing efficiency.
+
+# How to Usage
+1. Upload Files：Click on the "Click to upload 3MF files" upload area on the website's homepage and select one or more 3MF files to be converted.
+2. Automatic Conversion：Once the upload is complete, the tool will start the conversion automatically. A clear progress indicator will be displayed on the page to show the conversion status intuitively.
+3. Download Results：After the conversion is finished, click the download button corresponding to the file to obtain the converted STL file.
+
+# How to Deployment
 You can choose from two methods: a simple Python web server for quick deployment or Nginx for a more robust, production-ready setup.
 
 ---
